@@ -4,7 +4,7 @@ Este repositorio solo guarda el programa para descargar. No tiene código ni dat
 
 ## Descargar
 
-**[Descargar Inventario.exe](https://github.com/marcell6449/inventario-whatsapp-descargas/releases/latest/download/Inventario.exe)** (Windows, no requiere instalar nada ni tener cuenta de GitHub)
+**[Descargar Inventario.exe](https://github.com/marcell6449/inventario-whatsapp-descargas/raw/main/Inventario.exe)** (Windows, no requiere instalar nada ni tener cuenta de GitHub)
 
 ## Abrirlo
 
